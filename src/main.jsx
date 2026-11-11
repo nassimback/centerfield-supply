@@ -1,0 +1,13 @@
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App.jsx';
+import InnerPages from './InnerPages.jsx';
+import Studies from './Studies.jsx';
+import { currentRoute, prefixLocalPaths } from './paths.js';
+import './styles.css';
+import './polish.css';
+prefixLocalPaths();
+const route = currentRoute();
+const isStudies = route.replace(/\/$/, '') === '/design-studies';
+document.title = isStudies ? 'Section Design Studies | Centerfield Supply' : 'Centerfield Supply';
+createRoot(document.getElementById('root')).render(<React.StrictMode>{isStudies ? <Studies /> : route === '/' ? <App /> : <InnerPages />}</React.StrictMode>);
