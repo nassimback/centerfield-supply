@@ -1,10 +1,11 @@
 # Centerfield Supply
 
-## GitHub Pages preview
+## GitHub repository
 
-Pushes to `main` build and publish the preview at
-`https://nassimback.github.io/centerfield-supply/`. The preview uses `noindex`
-and keeps the live WordPress site unchanged. The contact form prepares an email
+The source is stored in the private `nassimback/centerfield-supply` repository.
+GitHub Pages is unavailable for private repositories on this account's current
+plan, so this repository does not publish a website. The app uses `noindex` and
+keeps the live WordPress site unchanged. The contact form prepares an email
 draft in the visitor's email app; it does not submit to a server.
 
 Local React + Vite homepage with self-hosted brand fonts, existing field photography, logo-derived decorative motifs and an original generated industrial background texture.
