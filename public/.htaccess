@@ -1,9 +1,10 @@
-# Single-page app: serve index.html for any path that is not a real file or directory
+# Single-page app: serve index.html for any path that is not a real file.
+# Directories (e.g. /resources/, which also holds PDFs) fall through to the app too.
+Options -Indexes
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]
 </IfModule>
