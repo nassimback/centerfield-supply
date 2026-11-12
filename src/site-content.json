@@ -199,13 +199,13 @@
     {
       "name": "Pipeline Integrity",
       "description": "Protect the pipe through demanding trench conditions.",
-      "examples": "CenterShieldâ„¢ rockguard, SaddleTechâ„¢ bag weights, pipe supports, sandbags",
+      "examples": "CenterShield™ rockguard, SaddleTech™ bag weights, pipe supports, sandbags",
       "path": "/products/pipeline-integrity/",
       "image": "saddletech",
       "index": 0
     },
     {
-      "name": "Big League Bentoniteâ„¢",
+      "name": "Big League Bentonite™",
       "description": "Choose the right bentonite for drilling, sealing or containment.",
       "examples": "Granular and powder sodium bentonite, trench breakers, ditch plugs, HDD",
       "path": "/products/bentonite/",
@@ -215,7 +215,7 @@
     {
       "name": "Environmental",
       "description": "Manage erosion, sediment and vegetation establishment.",
-      "examples": "AquaRockBagÂ®, erosion control blankets, coir, jute, silt fence, hydraulic mulch, native seed",
+      "examples": "AquaRockBag®, erosion control blankets, coir, jute, silt fence, hydraulic mulch, native seed",
       "path": "/products/environmental/",
       "image": "arb",
       "index": 2
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "name": "Bag Weight, Meter Bag & AquaRockBagÂ® Filling",
+      "name": "Bag Weight, Meter Bag & AquaRockBag® Filling",
       "description": "Filling support matched to the bag format, material and project requirements.",
       "path": "/services/filling/",
       "image": "saddletech",

@@ -1,0 +1,17 @@
+/* Product illustrations and packaging must remain legible, rather than being
+   enlarged and cropped like field photography. */
+.inner-page img[src*="hydrotex.webp"],
+.inner-page img[src*="category-downhole.webp"]{object-fit:contain;background:#fafafa;padding:20px}
+.inner-page .inner-hero-image img[src*="centershield.webp"]{object-position:72% 57%}
+.inner-page .inner-hero-image img[src*="st-013"]{object-position:65% 60%}
+.inner-page .inner-hero-image img[src*="arb-wide"]{object-position:65% 60%}
+.inner-page .inner-hero-image img[src*="bentonite-wide"]{object-position:65% 55%}
+.inner-page .inner-hero-image img[src*="catalogue-water-pumps"]{width:52%;margin-left:auto;object-fit:contain;background:#525838}
+.inner-page .inner-gallery img[src*="catalogue-"]{object-fit:contain;background:#fafafa}
+.inner-page .inner-gallery img[src*="saddletech.webp"]{object-fit:contain;background:#fafafa}
+.company-foundation:has(img[src*="team.webp"])>figure{background:#ededed;display:flex;align-items:center}
+.company-foundation>figure>img[src*="team.webp"]{object-fit:contain;height:auto;min-height:0;position:relative}
+@media(max-width:767px){.inner-page .inner-hero-image img[src*="hero-services-"],.inner-page .inner-hero-image img[src*="hero-sectors-"]{object-position:65% center}}
+@media(max-width:767px){.inner-page .inner-hero-image img[src*="catalogue-water-pumps"]{width:100%;object-position:center bottom}}
+/* Keep the verified low-resolution Hydrotex drawing at its native size. */
+.showcase-hydrotex .showcase-image{background:#fafafa;display:flex;align-items:center;justify-content:center;min-height:324px}.showcase-hydrotex .showcase-image img,.inner-page img[src$="/hydrotex.webp"]{object-fit:contain;object-position:center;box-sizing:content-box;width:225px;max-width:100%;height:186px;padding:0;margin:auto}.case-listing-link{margin-top:28px}

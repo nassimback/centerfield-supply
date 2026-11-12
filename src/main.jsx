@@ -10,6 +10,8 @@ import Explorations from './explorations/index.jsx';
 import { currentRoute, prefixLocalPaths } from './paths.js';
 import './styles.css';
 import './polish.css';
+import './card-refinements.css';
+import './resource-previews.css';
 prefixLocalPaths();
 const route = currentRoute();
 const isStudies = route.replace(/\/$/, '') === '/design-studies';

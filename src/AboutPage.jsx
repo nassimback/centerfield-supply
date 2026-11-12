@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 import { ArrowUpRight, ArrowDown, Phone } from '@phosphor-icons/react';
 import { Header, Footer } from './App.jsx';
 import './about.css';
+import './about-cohesion.css';
+import './about-cta-selected.css';
 
 const image = (name) => `/images/${name}.webp`;
 
@@ -68,7 +70,7 @@ export default function AboutPage() {
   return <>
     <a className="skip-link" href="#main">Skip to content</a>
     <Header inner />
-    <main id="main" className="ab">
+    <main id="main" className="ab ab-cohesive">
 
       <section className="ab-hero" aria-labelledby="ab-title">
         <div className="ab-wrap">
@@ -102,13 +104,11 @@ export default function AboutPage() {
 
       <section className="ab-position" id="position">
         <div className="ab-wrap ab-cols">
-          <Label>Position</Label>
           <div>
             <div className="ab-position-top">
               <h2 data-reveal>What looks right on paper doesn’t always hold up in the field. <em>We work in the space between the two.</em></h2>
               <figure className="ab-plate" data-reveal>
                 <div className="ab-frame"><img src={image('centershield')} alt="Pipeline construction in a snow-covered Western Canadian landscape" loading="lazy" width="900" height="900" /></div>
-                <figcaption>Pipeline construction in winter conditions</figcaption>
               </figure>
             </div>
             <div className="ab-prose" data-reveal>
@@ -226,10 +226,10 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="ab-cta" aria-labelledby="ab-cta-title">
+      <section className="ab-cta ab-cta-selected" aria-labelledby="ab-cta-title">
         <div className="ab-cta-copy">
           <p className="ab-label">Let’s get to work</p>
-          <h2 id="ab-cta-title">Tell us what<br />you’re working on.</h2>
+          <h2 id="ab-cta-title">Tell us what<br /><span>you’re working on.</span></h2>
           <p className="ab-cta-text">Have a product in mind or need help determining the right solution? Share a few details and we’ll help you work through the options.</p>
           <div className="ab-cta-actions">
             <a className="ab-cta-button" href="/contact/">Request a quote <ArrowUpRight size={22} aria-hidden="true" /></a>

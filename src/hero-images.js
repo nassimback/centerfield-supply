@@ -1,0 +1,26 @@
+// Landscape images from the client's existing library. These show application
+// context; product and project evidence remains in the page's original gallery.
+export const heroImages={
+ '/products/aquarockbag/':'arb-wide',
+ '/pipeline-integrity/bentonite/':'bentonite-wide',
+ '/pipeline-integrity/saddletech-bag-weights/':'x/st-013',
+ '/products/hydrotex-mat/':'hero-services-site-stabilization',
+ '/containment/water-pumps/':'catalogue-water-pumps-0',
+ '/downhole/lcm/':'hero-products-downhole',
+ '/products/bentonite/':'bentonite-wide',
+ '/products/environmental/':'arb-wide',
+ '/products/downhole/':'hero-products-downhole',
+ '/services/dust-control/':'hero-services-dust-control',
+ '/services/filling/':'x/yard-067',
+ '/services/hydroseeding-heliseeding/':'hero-services-hydro-heli-seeding',
+ '/services/concrete/':'hero-services-concrete',
+ '/services/rentals/':'supply-yard',
+ '/services/environmental-consultations/':'hero-services-environmental',
+ '/sectors/forestry/':'hero-sectors-forestry',
+ '/sectors/rail/':'hero-sectors-rail',
+ '/sectors/':'supply-yard',
+ '/case-studies/bentonite-supply/':'bentonite-wide',
+ '/products/':'supply-yard',
+ '/services/':'x/yard-067',
+ '/resources/':'supply-yard',
+};

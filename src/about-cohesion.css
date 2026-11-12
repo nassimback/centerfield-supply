@@ -1,0 +1,44 @@
+/* Match the selected inner-page hero and the site's editorial scale. */
+.ab.ab-cohesive{--ab-ink:#0a0a0a;--ab-paper:#fafafa;--ab-pad:85px;background:#fafafa;color:#0a0a0a}
+.ab-cohesive .ab-hero{position:relative;isolation:isolate;padding:55px 0;min-height:650px;background:#525838;color:white;overflow:hidden}
+.ab-cohesive .ab-hero>.ab-wrap{position:relative;padding-top:52px}
+.ab-cohesive .ab-meta{position:absolute;top:0;left:0;right:0;display:block;border:0;padding:0;letter-spacing:0;text-transform:none;color:white}
+.ab-cohesive .ab-meta>span{display:none}
+.ab-cohesive .ab-hero h1{font:68px/1.04 var(--font-heading);margin:0;background:rgb(82 88 56 / .94);max-width:600px;padding:38px 35px 0}
+.ab-cohesive .ab-line{padding:0;overflow:visible;display:inline}.ab-cohesive .ab-line>span{display:inline}.ab-cohesive .ab-line:not(:last-child)>span:after{content:' '}.ab-cohesive .ab-lime{display:block;color:#9dd732}
+.ab-cohesive .ab-hero-foot{display:block;margin:0}
+.ab-cohesive .ab-hero-intro{max-width:600px;background:rgb(82 88 56 / .94);padding:25px 35px 38px}
+.ab-cohesive .ab-hero-intro p{font-size:17px;line-height:1.8;max-width:none;color:#f8f8f8}
+.ab-cohesive .ab-scroll{background:#9dd732;color:#0a0a0a;border:0;padding:18px 24px;margin-top:25px}
+.ab-cohesive .ab-hero-plate{position:absolute;inset:-55px calc((100vw - 100%)/-2);height:650px;z-index:-1}
+.ab-cohesive .ab-hero-plate .ab-frame{height:100%;aspect-ratio:auto}
+.ab-cohesive .ab-hero-plate img{object-position:center 30%}
+.ab-cohesive .ab-hero-plate figcaption,.ab-cohesive .ab-frame:before,.ab-cohesive .ab-frame:after,.ab-cohesive .ab-ticker{display:none}
+.ab-cohesive .ab-cols{grid-template-columns:1fr;gap:25px}
+.ab-cohesive .ab-label{border:0;padding:0;font-size:11px;letter-spacing:1.8px;color:#697246}
+.ab-cohesive h2,.ab-cohesive .ab-position h2,.ab-cohesive .ab-ledger h2,.ab-cohesive .ab-pillars h2,.ab-cohesive .ab-people h2,.ab-cohesive .ab-index h2{font-size:clamp(44px,4.7vw,68px);line-height:1.04}
+.ab-cohesive .ab-ledger{background:#ededed;color:#0a0a0a}
+.ab-cohesive .ab-ledger .ab-label{color:#525838}
+.ab-cohesive .ab-partner .ab-label{color:#9dd732}
+.ab-cohesive .ab-ledger .ab-figures,.ab-cohesive .ab-ledger .ab-figures>div{border-color:#ababaB}
+.ab-cohesive .ab-ledger .ab-figures dt,.ab-cohesive .ab-ledger .ab-note{color:#525838}
+.ab-cohesive .ab-ledger .ab-figures dt span{color:#525838}
+.ab-cohesive .ab-figure{font-size:100px!important;color:#525838;line-height:1;margin-top:25px!important}
+.ab-cohesive .ab-ledger .ab-figures>div:first-child .ab-figure{color:#525838}
+.ab-cohesive .ab-figures{margin-top:40px}
+.ab-cohesive .ab-pillar-grid{border:0;gap:30px;margin-top:40px}
+.ab-cohesive .ab-pillar-grid article{border:0;min-height:240px;background:#f8f8f8;padding:30px}
+.ab-cohesive .ab-pillar-grid h3{font:38px/1.1 var(--font-heading)}
+.ab-cohesive .ab-essay{background:#fafafa;color:#0a0a0a}
+.ab-cohesive .ab-essay-line{font-size:80px}
+.ab-cohesive .ab-people{background:white;color:#0a0a0a}
+.ab-cohesive .ab-roster li{border-color:#ababab}.ab-cohesive .ab-roster em,.ab-cohesive .ab-roster small,.ab-cohesive .ab-people-head p{color:#5e6950}
+.ab-cohesive .ab-roster strong{font-size:42px}.ab-cohesive .ab-roster li>span{color:#525838}
+.ab-cohesive .ab-plate figcaption{color:#65734e}
+.ab-cohesive .ab-team-plate figcaption a{background:#9dd732;color:#0a0a0a;border:0;padding:14px 20px}
+.ab-cohesive .ab-land{background:#f8f8f8;color:#0a0a0a}
+.ab-cohesive .ab-land-text{font-size:clamp(25px,2.7vw,38px);line-height:1.5}
+.ab-cohesive .ab-index li a{border-color:#ababab}.ab-cohesive .ab-index li a>svg{background:#9dd732;color:#0a0a0a;width:46px;height:46px;padding:11px}
+.ab-cohesive .ab-partner,.ab-cohesive .ab-cta-copy{background:#525838;color:white}
+.ab-cohesive .ab-cta .ab-label{color:#9dd732}
+@media(max-width:767px){.ab.ab-cohesive{--ab-pad:65px}.ab-cohesive .ab-hero{min-height:650px;padding:28px 0 55px}.ab-cohesive .ab-hero>.ab-wrap{padding-top:48px}.ab-cohesive .ab-hero h1{font-size:48px;padding:30px 24px 0}.ab-cohesive .ab-hero-intro{padding:24px 24px 30px}.ab-cohesive .ab-hero-plate{top:-28px;height:750px}.ab-cohesive .ab-hero-intro p{font-size:16px}.ab-cohesive .ab-figure{font-size:78px!important}.ab-cohesive .ab-pillar-grid{gap:20px}.ab-cohesive .ab-index li a{padding-right:12px}}

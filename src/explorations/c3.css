@@ -1,10 +1,10 @@
 /* Concept 3: The Catalogue (technical and product-led) */
-.c3 { --bg: #efefeb; --panel: #fff; --ink: #23241e; --line: #d3d4cb; --mute: #5c5f51; --moss: #56603a; --g: clamp(16px, 2.6vw, 44px); --pad: clamp(64px, 7vw, 120px); background: var(--bg); color: var(--ink); font-size: 15px; }
+.c3 { --bg: #efefeb; --panel: #fff; --ink: #0a0a0a; --line: #ededed; --mute: #5c5f51; --moss: #56603a; --g: clamp(16px, 2.6vw, 44px); --pad: clamp(64px, 7vw, 120px); background: var(--bg); color: var(--ink); font-size: 15px; }
 .c3 main > section { margin-inline: var(--g); }
 .c3-tag { font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--moss); display: flex; align-items: center; gap: 10px; }
 .c3-tag::before { content: ''; width: 9px; height: 9px; background: var(--lime); outline: 1px solid var(--ink); }
 .c3 h2 { font-size: clamp(44px, 4.6vw, 80px); line-height: .92; }
-.c3-lede { font-size: 17px; line-height: 1.65; color: #3d4034; }
+.c3-lede { font-size: 17px; line-height: 1.65; color: #525838; }
 .c3-head { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 60px; align-items: end; margin-bottom: clamp(26px, 3vw, 44px); }
 .c3-head .c3-tag { grid-column: 1 / -1; }
 .c3-head > p:not(.c3-tag) { font-size: 16px; line-height: 1.65; color: var(--mute); max-width: 560px; justify-self: end; }
@@ -14,7 +14,7 @@
 .c3-btn-line:hover { background: var(--ink); color: #fff; }
 
 /* Header */
-.c3-util { display: flex; align-items: center; gap: 26px; padding: 8px var(--g); background: var(--ink); color: #dfe3d4; font-size: 12px; }
+.c3-util { display: flex; align-items: center; gap: 26px; padding: 8px var(--g); background: var(--ink); color: #ededed; font-size: 12px; }
 .c3-util span { margin-right: auto; }
 .c3-util a { display: inline-flex; align-items: center; gap: 7px; }
 .c3-header { position: sticky; top: 0; z-index: 60; display: flex; align-items: center; gap: 22px; padding: 12px var(--g); background: var(--panel); border-bottom: 1px solid var(--line); }
@@ -64,7 +64,7 @@
 .c3-detail-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s; }
 .c3-detail-photo img.is-on { opacity: 1; }
 .c3-detail h2 { font-size: clamp(40px, 3.6vw, 62px); margin-top: 18px; }
-.c3-detail > p { font-size: 16px; line-height: 1.55; margin-top: 8px; color: #3d4034; }
+.c3-detail > p { font-size: 16px; line-height: 1.55; margin-top: 8px; color: #525838; }
 .c3-detail dl { margin-top: 16px; border-top: 1px solid var(--line); }
 .c3-detail dl div { display: grid; grid-template-columns: 84px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .c3-detail dt { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); padding-top: 6px; }
@@ -98,7 +98,7 @@
 .c3-matrix td { text-align: center; border-left: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--ink); }
 .c3-matrix td svg { display: inline-block; padding: 5px; width: 30px; height: 30px; background: var(--bg); border: 1px solid var(--line); transition: background .2s, border-color .2s; }
 .c3-matrix tbody tr { transition: background .2s; }
-.c3-matrix tbody tr.is-on { background: #f6f8ec; }
+.c3-matrix tbody tr.is-on { background: #f8f8f8; }
 .c3-matrix tbody tr.is-on td svg { background: var(--lime); border-color: var(--ink); }
 .c3-matrix tbody tr:last-child :is(th, td) { border-bottom: 0; }
 
@@ -156,10 +156,10 @@
 .c3-service-grid h3 { font-size: clamp(26px, 2vw, 32px); line-height: 1; margin-top: 8px; }
 .c3-service-grid p { font-size: 14px; line-height: 1.55; margin-top: 10px; color: var(--mute); }
 .c3-service-grid > a > svg:last-child { position: absolute; top: 22px; right: 22px; opacity: 0; transition: opacity .2s; }
-.c3-service-grid > a:hover { background: #f6f8ec; }
+.c3-service-grid > a:hover { background: #f8f8f8; }
 .c3-service-grid > a:hover > svg:last-child { opacity: 1; }
 .c3-service-grid .c3-service-cta { background: var(--lime); justify-content: flex-end; }
-.c3-service-grid .c3-service-cta:hover { background: #d5ff93; }
+.c3-service-grid .c3-service-cta:hover { background: #b0df5b; }
 .c3-service-cta p { color: var(--ink); }
 .c3-service-grid .c3-service-cta > span { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: 0; color: var(--ink); border-bottom: 1px solid var(--ink); padding-bottom: 5px; }
 
@@ -178,7 +178,7 @@
 .c3-docs { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); }
 .c3-docs h3 { font-size: 34px; padding: 20px 22px 16px; border-bottom: 2px solid var(--ink); }
 .c3-docs a { display: grid; grid-template-columns: 76px 1fr 22px; gap: 16px; align-items: center; padding: 14px 22px; border-bottom: 1px solid var(--line); flex: 1; transition: background .2s; }
-.c3-docs a:hover { background: #f6f8ec; }
+.c3-docs a:hover { background: #f8f8f8; }
 .c3-docs img { width: 76px; height: 76px; object-fit: contain; background: var(--bg); padding: 6px; }
 .c3-docs small { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
 .c3-docs strong { display: block; font: 400 26px/1 var(--head); text-transform: uppercase; margin-top: 5px; }
@@ -201,7 +201,7 @@
 .c3-quote aside { background: var(--olive); color: #fff; padding: clamp(26px, 3.4vw, 56px); }
 .c3-quote aside .c3-tag { color: var(--lime); }
 .c3-quote aside h2 { margin: 18px 0 16px; }
-.c3-quote aside p { font-size: 15px; line-height: 1.7; color: #dfe3d4; }
+.c3-quote aside p { font-size: 15px; line-height: 1.7; color: #ededed; }
 .c3-quote-phone { display: block; font: 400 clamp(46px, 4vw, 68px)/1 var(--head); color: var(--lime); margin: 30px 0 6px; }
 .c3-quote aside > a:not(.c3-quote-phone) { font-weight: 600; border-bottom: 1px solid currentColor; }
 .c3-quote-addr { margin-top: 30px; padding-top: 18px; border-top: 1px solid rgb(255 255 255 / .22); font-size: 14px !important; }
